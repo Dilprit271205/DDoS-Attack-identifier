@@ -1,0 +1,5 @@
+{
+  "name": "DDoS Attack Detector",
+  "description": "A mobile-first web application that simulates real-time network traffic monitoring and uses the Gemini API to analyze and provide mitigation strategies for simulated DDoS attacks.",
+  "requestFramePermissions": []
+}
